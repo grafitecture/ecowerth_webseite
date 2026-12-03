@@ -8,6 +8,7 @@ Klickbarer Prototyp der neuen Website der ecowerth GmbH, gestaltet von Grafitect
 |---|---|
 | `public/index.html` | Der Prototyp hinter einer Login-Seite. Der Seiteninhalt ist verschlüsselt (AES-256-GCM, Schlüssel per PBKDF2-SHA-256) und wird erst im Browser mit dem Passwort entschlüsselt. |
 | `public/impressum.html`, `public/datenschutz.html` | Impressum und Datenschutzerklärung, ohne Passwort erreichbar unter `/impressum` und `/datenschutz` (Deutsch/Englisch). Inhalt identisch mit den Rechtsseiten im Prototyp. |
+| `public/sachverstaendigenbuero/` | Eigenständiger One-Pager „Sachverständigenbüro Florian Werthmann“ unter `/sachverstaendigenbuero` (seit 03.12.2026), nicht aus dem Prototyp verlinkt. Eigene Login-Seite (gleiches Verfahren, Browser-Speicher `fw-zugang`/`fw-lang`), eigenes Impressum (Florian Werthmann als Privatperson) und eigene Datenschutzerklärung unter `/sachverstaendigenbuero/impressum` und `/sachverstaendigenbuero/datenschutz`, ohne Passwort erreichbar. Logo und Farben aus `LOGO_SACH.pdf` (Blau #043751, Grau PANTONE 428 C #AEB9BF), Schrift Montserrat, Icons Lucide (ISC). |
 | `public/robots.txt`, `vercel.json` | Keine Indexierung durch Suchmaschinen, statische Auslieferung aus `public/`, Adressen ohne `.html` (`/impressum.html` leitet auf `/impressum` weiter), Function Region Frankfurt (`fra1`). |
 
 Das Passwort steht bewusst nirgends in diesem Repository. Es wird separat weitergegeben.

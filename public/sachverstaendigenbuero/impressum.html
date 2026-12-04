@@ -32,8 +32,8 @@ a:hover{color:var(--blau-hover)}
 .l-lang{display:flex; border:1px solid var(--linie); border-radius:3px; overflow:hidden}
 .l-lang button{font:inherit; font-size:13px; font-weight:600; letter-spacing:.04em; padding:6px 9px; border:0; background:transparent; color:var(--muted); cursor:pointer}
 .l-lang button[aria-pressed="true"]{background:var(--blau); color:#fff}
-.l-back{font-size:15px; font-weight:600; text-decoration:none; white-space:nowrap}
-.l-back:hover{text-decoration:underline}
+.l-back{font-size:15px; font-weight:600; text-decoration:none; white-space:nowrap; padding:8px 11px; border-radius:3px}
+.l-back:hover{background:#CCFF66; color:var(--blau)}
 main{padding-block:clamp(48px, 6vw, 96px) clamp(64px, 8vw, 120px)}
 [data-doc]{max-width:760px}
 html[lang="de"] [data-doc="en"], html[lang="en"] [data-doc="de"]{display:none}
@@ -50,8 +50,8 @@ h1{margin:0 0 36px; color:var(--blau); font-weight:700; font-size:clamp(32px, 2.
 .l-foot{background:var(--blau-tief); color:#B9C5CB; font-size:14px}
 .l-foot .wrap{display:flex; flex-wrap:wrap; justify-content:space-between; gap:10px 24px; padding-block:22px}
 .l-foot nav{display:flex; gap:20px; flex-wrap:wrap}
-.l-foot a{color:#fff; text-decoration:none}
-.l-foot a:hover{text-decoration:underline}
+.l-foot a{color:#fff; text-decoration:none; padding:3px 7px; margin:-3px -7px; border-radius:3px}
+.l-foot a:hover{background:#CCFF66; color:var(--blau)}
 @media (max-width:480px){
   :root{--head:64px}
   .l-home img{height:34px}
